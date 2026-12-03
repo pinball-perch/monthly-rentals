@@ -85,7 +85,7 @@ footer .social{margin:14px 0 0}
 <h1>Monthly Pinball Rentals</h1>
 <p>Bring the arcade home. Rent a real pinball machine by the month, delivered and set up for you.</p>
 <span class="sticker">Small business &middot; Locally owned &amp; operated in Port Clinton, OH</span>
-<a class="btn" href="mailto:info@thepinballperch.com?subject=Game%20rental%20request&body=Hi%21%20I%27d%20like%20to%20reserve%20a%20game.%0A%0AName%3A%0AGame%3A%0ADesired%20start%20date%3A%0ADelivery%20address%20%28and%20whether%20it%27s%20in%20a%20basement%29%3A%0AHome%2C%20business%20or%20Airbnb%3A%0A">Reserve a game</a>
+<a class="btn" href="mailto:info@thepinballperch.com?subject=Game%20rental%20request&body=Hi%21%20I%27d%20like%20to%20reserve%20a%20game.%0A%0AName%3A%0AGame%3A%0ADesired%20start%20date%3A%0ADelivery%20address%3A%0AWhere%20you%27d%20like%20the%20game%20set%20up%3A%0AHome%2C%20business%20or%20Airbnb%3A%0A">Reserve a game</a>
 </div></div>
 
 <div class="wrap">
@@ -175,7 +175,7 @@ GAMES.forEach(function(g){
   meta.textContent = parts.join("  \u00b7  ");
   body.appendChild(meta);
   var rb = el("a", "btn small", "Reserve");
-  rb.href = "mailto:info@thepinballperch.com?subject=" + encodeURIComponent("Rental request: " + g.name) + "&body=" + encodeURIComponent("Hi! I'd like to reserve " + g.name + ".\n\nName:\nDesired start date:\nDelivery address (and whether it's in a basement):\nHome, business or Airbnb:\n");
+  rb.href = "mailto:info@thepinballperch.com?subject=" + encodeURIComponent("Rental request: " + g.name) + "&body=" + encodeURIComponent("Hi! I'd like to reserve " + g.name + ".\n\nName:\nDesired start date:\nDelivery address:\nWhere you'd like the game set up:\nHome, business or Airbnb:\n");
   body.appendChild(rb);
   card.appendChild(body);
   grid.appendChild(card);
